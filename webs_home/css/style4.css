@@ -1,0 +1,230 @@
+/* Start Variable */
+:root {
+  --main-color: blue;
+  --gray-color: gray;
+  --main-duration: 0.5s;
+  direction: rtl;
+
+}
+
+/* End Variable */
+/* Start Global Rules */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 80%;
+  margin: auto;
+}
+
+html {
+  font-size: 12px;
+  scroll-behavior: smooth;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  direction: rtl;
+  caret-color: var(--main-color);
+}
+
+.input-box {
+  text-align: right;
+  margin-bottom: 25px;
+}
+
+textarea {
+  height: 140px;
+  margin-bottom: 12px;
+}
+
+.input-box select {
+  width: 20%;
+  height: 30px;
+  border: 1px solid gainsboro;
+  border-radius: 10px;
+  margin: 0 0 12px 12px;
+}
+
+.diffrentHead {
+  font-size: 2rem;
+  text-align: center;
+  margin: 25px 0 25px 0;
+  color: gray;
+}
+
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* End Global Rules */
+/* Start Header */
+header {
+  position: relative;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  min-height: 90px;
+}
+
+header .container::after {
+  content: "";
+  position: absolute;
+  background-color: var(--main-color);
+  width: calc(100% - 30px);
+  height: 1px;
+  bottom: 0;
+  left: 15px;
+}
+
+header .container .logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header .container .logo img {
+  height: 30px;
+  margin-right: 5px;
+}
+
+header .container .logo h1 {
+  font-size: 18px;
+  color: var(--main-color);
+  font-weight: bold;
+}
+
+header .container nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .container nav ul {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+
+header .container nav ul li a {
+  padding: 20px 10px;
+  color: gray;
+  font-size: 18px;
+  font-weight: bold;
+  margin-right: 30px;
+  position: relative;
+  transition: var(--main-duration);
+}
+
+/* header .container nav ul li a.active, */
+header .container nav ul li a:hover {
+  color: var(--main-color);
+  border-bottom: 1px solid var(--main-color);
+}
+
+button {
+  display: block;
+  border: none;
+  padding: 5px 10px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 20px;
+  transition: var(--main-duration);
+}
+
+button:hover {
+  background-color: black !important;
+  color: var(--main-color) !important;
+}
+
+/* End Header */
+/* Start Responsive Rules */
+@media (max-width: 991px) {
+  body {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  header .container {
+    flex-direction: column;
+  }
+
+  header .container nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header .container nav ul li a {
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 767px) {
+  header .container {
+    padding: 0 15px;
+  }
+
+  header .container .logo {
+    margin-bottom: 15px;
+  }
+
+  .btn {
+    margin-top: 15px;
+  }
+
+  .header nav ul {
+    flex-direction: column;
+  }
+
+  .header nav ul li {
+    margin-bottom: 15px;
+  }
+
+  .header nav ul li a {
+    font-size: 16px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  header .container .logo h1 {
+    font-size: 16px;
+  }
+
+  header .container nav ul li a {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .btn button {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}
+/* End Responsive Rules */

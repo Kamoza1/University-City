@@ -1,0 +1,20 @@
+.contact, .information div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.information div {
+    margin: 12px 0;
+    font-size: 1.5rem;
+    justify-content: flex-start;
+    gap: 5px;
+}
+/* إضافة هذه القواعد CSS في ملف CSS الخاص بك */
+
+.information div img {
+    width: 30px; /* يمكنك تعديل القيمة لتناسب التصميم */
+    height: auto; /* ليكون الحجم متناسب تلقائياً */
+    margin-right: 10px; /* مساحة بين الأيقونة والنص */
+}
+

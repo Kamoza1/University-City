@@ -1,0 +1,635 @@
+/* Start Variable */
+:root {
+  --main-color: blue;
+  --gray-color:gray;
+  --main-duration: 0.5s;
+
+}
+/* End Variable */
+/* Start Global Rules */
+* {
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+}
+
+body {
+  width: 80%;
+  margin: auto;
+}
+
+html {
+  font-size: 12px;
+  scroll-behavior: smooth;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+
+input ,textarea{
+  display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    direction: rtl;
+    caret-color: var(--main-color);
+}
+
+.input-box {
+  text-align: right;
+  margin-bottom: 25px;
+}
+
+textarea {
+  height: 140px;
+  margin-bottom: 12px;
+}
+
+.input-box select {
+  width: 20%;
+    height: 30px;
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    margin:0 0 12px 12px;
+}
+
+
+.diffrentHead {
+  font-size: 2rem;
+    text-align: center;
+    margin: 25px 0 25px 0;
+    color: gray;
+}
+
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* End Global Rules */
+/* Start Header */
+header {
+  position: relative;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  min-height: 90px;
+}
+header .container::after {
+  content: "";
+  position: absolute;
+  background-color: var(--main-color);
+  width: calc(100% - 30px);
+  height: 1px;
+  bottom: 0;
+  left: 15px;
+}
+header .container .logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .container .logo img {
+  height: 30px;
+  margin-right: 5px;
+}
+header .container .logo h1 {
+  font-size: 18px;
+  color: var(--main-color);
+  font-weight: bold;
+}
+header .container nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .container nav .toggle-menu {
+  color: black;
+  font-size: 22px;
+}
+
+
+@media (min-width: 768px) {
+  header .container nav .toggle-menu {
+    display: none;
+  }
+}
+header .container nav ul {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+@media (max-width: 767px) {
+  header .container nav {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 991px) {
+  header .container nav ul {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 767px) {
+  header .container nav ul {
+    display: none;
+  }
+  header .container nav .toggle-menu:hover + ul {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 1;
+  }
+  header .container nav .toggle-menu:hover + ul li a {
+    padding: 40px;
+  }
+}
+header .container nav ul li a {
+  padding: 20px 10px;
+  color: gray;
+  font-size: 18px;
+  font-weight: bold;
+  margin-right: 30px;
+  position: relative;
+  transition: var(--main-duration);
+  -webkit-transition: var(--main-duration);
+  -moz-transition: var(--main-duration);
+  -ms-transition: var(--main-duration);
+  -o-transition: var(--main-duration);
+}
+/* header .container nav ul li a.active, */
+header .container nav ul li a:hover {
+  color: var(--main-color);
+  border-bottom: 1px solid var(--main-color);
+}
+@media (max-width: 767px) {
+  header .container nav ul li a.active {
+    color: var(--main-color);
+  }
+  header .container nav ul li a:hover {
+    border: none;
+  }
+}
+button {
+  display: block;
+  border: none;
+  padding: 5px 10px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--main-color);
+  color: white;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+  transition: var(--main-duration);
+  -webkit-transition: var(--main-duration);
+  -moz-transition: var(--main-duration);
+  -ms-transition: var(--main-duration);
+  -o-transition: var(--main-duration);
+}
+ button:hover {
+  background-color: black !important;
+  color: var(--main-color) !important;
+}
+@media (max-width: 991px) {
+  header .container nav .btn {
+    display: none;
+  }
+}
+/* End Header */
+/* Start Landing */
+.landing {
+  position: relative;
+  margin-top: 15px;
+}
+.landing .container {
+  /* background-image: url(../imges/single_room_with_ensuite1.jpg); */
+  background-size: cover;
+  height: 500px;
+  position: relative;
+  border-radius: 20px 20px 100px 20px;
+  -webkit-border-radius: 20px 20px 100px 20px;
+  -moz-border-radius: 20px 20px 100px 20px;
+  -ms-border-radius: 20px 20px 100px 20px;
+  -o-border-radius: 20px 20px 100px 20px;
+}
+
+@media (max-width: 767px) {
+  .landing .container {
+    border-radius: 0;
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+    -ms-border-radius: 0;
+    -o-border-radius: 0;
+  }
+}
+.landing .container .info {
+  position: absolute;
+  left: 44%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+  width: 700px;
+  max-width: 100%;
+  text-align: right;
+  margin-left: 50px;
+  display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    z-index: 50;
+}
+
+#mainPic {
+  width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    filter: brightness(0.7);
+}
+
+@media (max-width: 991px) {
+  .landing .container .info {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+.landing .container .info h2 {
+  font-weight: bold;
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: white;
+  -webkit-text-stroke: 1px gray;
+}
+@media (max-width: 767px) {
+  .landing .container .info h2 {
+    font-size: 28px;
+  }
+}
+.landing .container .info p {
+  font-weight: 500;
+  font-size: 20px;
+  color: white;
+}
+/* End Landing */
+/* Start Services */
+.services {
+   margin-top: 100px;
+    margin-bottom: 100px;
+    background-color: rgb(243, 242, 241);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+.services > h2 {
+   text-align: center;
+    margin-bottom: 50px;
+    font-size: 30px;
+    font-weight: bold;
+    color: gray;
+}
+
+
+.services .container .options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.services .container .options .option {
+  background-color: white;
+  color: black;
+  text-align: center;
+  box-shadow: 0px 12px 20px 0px rgb(0 0 0 / 13%),
+    0px 2px 4px 0px rgb(0 0 0 / 12%);
+  margin-bottom: 50px;
+  border-radius: 40px;
+  -webkit-border-radius: 40px;
+  -moz-border-radius: 40px;
+  -ms-border-radius: 40px;
+  -o-border-radius: 40px;
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px 0 20px 0;
+}
+.services .container .options .option h2 {
+  position: relative;
+  font-size: 20px;
+  font-weight: bold;
+}
+.services .container .options .option h2::before {
+  content: "";
+  position: absolute;
+  background-color: #333;
+  width: 100px;
+  height: 1px;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.services .container .options .option p {
+  font-size: 16px;
+  margin-top: 25px;
+}
+.services .container .options .option img {
+  width: 30px;
+  max-width: 100%;
+}
+/* End Services */
+/* Start Portfolio */
+.portfolio {
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.portfolio .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+@media (max-width: 767px) {
+  .portfolio .container {
+    display: flex;
+    flex-direction: column;
+  }
+}
+.portfolio .container .image {
+  width: 50%;
+}
+@media (max-width: 767px) {
+  .portfolio .container .image {
+    width: 300px;
+  }
+}
+.portfolio .container .image img {
+  max-width: 100%;
+}
+.portfolio .register div {
+  position: relative;
+}
+@media (max-width: 767px) {
+  .portfolio .container .info h2 {
+    font-size: 20px;
+  }
+}
+.portfolio .container .info button {
+  position: absolute;
+  right: 0;
+}
+/* End Portfolio */
+
+/* submitPage */
+.order {
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.order h2 {
+  font-size: 2rem;
+}
+.order p {
+  color: var(--gray-color);
+}
+
+.insideOrder {
+  display: flex;
+  gap: 5px;
+}
+
+.typeOf  {
+  position: relative;
+    display: block;
+    margin-right: 60px;
+    padding: 10px;
+    border: 1px solid var(--main-color);
+    color: black;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: var(--main-duration);
+    -webkit-transition: var(--main-duration);
+    -moz-transition: var(--main-duration);
+    -ms-transition: var(--main-duration);
+    -o-transition: var(--main-duration);
+}
+
+.typeOf::before {
+  content: "";
+    position: absolute;
+    width: 0;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background-color: var(--main-color);
+    transition: var(--main-duration);
+    -webkit-transition: var(--main-duration);
+    -moz-transition: var(--main-duration);
+    -ms-transition: var(--main-duration);
+    -o-transition: var(--main-duration);
+    z-index: -1;
+ 
+}
+
+.typeOf:hover::before {
+  width: 100% !important;
+}
+
+.typeOf select {
+  border: none;
+    background-color: transparent;
+}
+
+/* enquiryPage */
+#enquiryBtn {
+  margin-top: 20px;
+}
+
+/* instructions */
+
+main .instruct {
+  text-align: center;
+}
+
+main .instruct h2 {
+  margin: 20px auto 40px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+main .instruct .links {
+  list-style-type: decimal;
+  text-align: right;
+  direction: rtl;
+}
+
+main .instruct .links li {
+  font-size: 17px;
+  font-weight: bold;
+  padding: 4px;
+}
+
+main .instruct .box {
+  text-align: center;
+}
+
+main .instruct .box ul {
+  direction: rtl;
+  list-style-type: decimal;
+  text-align: right;
+}
+main .instruct .box ul li {
+  padding: 2px;
+  font-size: 16px;
+  font-weight: bold;
+}
+main .instruct .box p {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: right;
+  display: block;
+  margin: 15px;
+}
+
+
+main .files {
+  direction: rtl;
+  margin: 15px;
+}
+
+main .files h3 {
+  font-size: 18px;
+  font-weight: bold;
+}
+main .files .refs {
+  display: flex;
+  flex-direction: column;
+}
+main .files .refs a {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  transition: var(--main-duration);
+  -webkit-transition: var(--main-duration);
+  -moz-transition: var(--main-duration);
+  -ms-transition: var(--main-duration);
+  -o-transition: var(--main-duration);
+}
+
+main .files .refs a:hover {
+  color: var(--main-color);
+}
+
+
+/* //absence page  */
+#absenceForm {
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#absenceForm div {
+  width:30%;
+}
+
+.instrctCnfrm {
+  width: 5%;
+}
+
+/* enqueryPage */
+.mainDiv {
+  width: 100%;
+    margin: 15px 0 15px 0;
+}
+
+.mainDiv div ,.personalInfo div {
+   display: flex;
+    font-size: 1.5rem;
+    justify-content: space-evenly;
+    align-items: center;
+    direction: rtl;
+}
+.mainDiv div p:first-child {
+  color: black;
+}
+
+/* profile */
+.userInformation {
+  display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.personalInfo div {
+  justify-content: flex-start;
+}
+
+.special {
+  margin-right: 12px;
+    color: gray;
+    font-size: 1.2rem;
+}
+
+
+#userInfo {
+  width: 20%;
+  height: 200px;
+    border-radius: 50%;
+    border: 3px solid var(--main-color);
+    overflow: hidden;
+text-align: center;
+}
+
+/* footer */
+footer {
+  border-top: 1px blue solid;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+footer .logo {
+  display: flex;
+    flex-direction: row-reverse;
+    gap: 7px;
+}
+footer  .logo img {
+  height: 30px;
+  margin-right: 5px;
+}
+footer  .logo h1 {
+  font-size: 18px;
+  color: var(--main-color);
+  font-weight: bold;
+}
+@media screen and (max-width:600px) {
+  body {
+    width: 100%;
+  }
+
+
+  #absenceForm div {
+  width:30%;
+}
+}

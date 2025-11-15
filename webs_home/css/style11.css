@@ -1,0 +1,235 @@
+/* Start Variable */
+:root {
+  --main-color: blue;
+  --main-duration: 0.5s;
+}
+/* End Variable */
+/* Start Global Rules */
+* {
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Small Screens */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* Medium Screens */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large Screens */
+@media (min-width: 1199px) {
+  .container {
+    width: 1170px;
+  }
+}
+/* End Global Rules */
+/* Start Header */
+header {
+  position: relative;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  min-height: 90px;
+}
+header .container::after {
+  content: "";
+  position: absolute;
+  background-color: var(--main-color);
+  width: calc(100% - 30px);
+  height: 1px;
+  bottom: 0;
+  left: 15px;
+}
+header .container .logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .container .logo img {
+  height: 30px;
+  margin-right: 5px;
+}
+header .container .logo h1 {
+  font-size: 18px;
+  color: var(--main-color);
+  font-weight: bold;
+}
+header .container nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .container nav .toggle-menu {
+  color: black;
+  font-size: 22px;
+}
+@media (min-width: 768px) {
+  header .container nav .toggle-menu {
+    display: none;
+  }
+}
+header .container nav ul {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+@media (max-width: 767px) {
+  header .container nav {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 991px) {
+  header .container nav ul {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 767px) {
+  header .container nav ul {
+    display: none;
+  }
+  header .container nav .toggle-menu:hover + ul {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    z-index: 1;
+  }
+  header .container nav .toggle-menu:hover + ul li a {
+    padding: 40px;
+  }
+}
+header .container nav ul li a {
+  display: block;
+  padding: 20px 10px;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  margin-right: 30px;
+  position: relative;
+  transition: var(--main-duration);
+  -webkit-transition: var(--main-duration);
+  -moz-transition: var(--main-duration);
+  -ms-transition: var(--main-duration);
+  -o-transition: var(--main-duration);
+}
+/* header .container nav ul li a.active, */
+header .container nav ul li a:hover {
+  color: var(--main-color);
+  border-bottom: 1px solid var(--main-color);
+}
+@media (max-width: 767px) {
+  header .container nav ul li a.active {
+    color: var(--main-color);
+  }
+  header .container nav ul li a:hover {
+    border: none;
+  }
+}
+header .container nav .btn button {
+  display: block;
+  border: none;
+  padding: 5px 10px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--main-color);
+  color: black;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+  transition: var(--main-duration);
+  -webkit-transition: var(--main-duration);
+  -moz-transition: var(--main-duration);
+  -ms-transition: var(--main-duration);
+  -o-transition: var(--main-duration);
+}
+header .container nav .btn button:hover {
+  background-color: black;
+  color: var(--main-color);
+}
+@media (max-width: 991px) {
+  header .container nav .btn {
+    display: none;
+  }
+}
+/* End Header */
+/* Start Landing */
+.landing {
+  position: relative;
+  margin-top: 0;
+}
+
+.landing .image {
+  background-image: url(../imges/single_room_with_ensuite1.jpg);
+  background-size: cover;
+  height: 100vh;
+  border-radius: 20px;
+  position: relative; /* Add this */
+  display: flex; /* Add this */
+  align-items: center; /* Add this */
+  justify-content: center; /* Add this */
+}
+
+.landing h1 {
+  font-size: 75px;
+  font-weight: bold;
+
+  text-align: center;
+  color: rgb(5, 5, 5);
+  padding: 50px;
+  display: inline-block;
+  border-radius: 20px;
+  opacity: 0.8;
+}
+
+/* End Landing */
+/* Start Footer */
+footer {
+  padding: 25px;
+}
+footer p {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+@media (max-width: 767px) {
+  footer {
+    padding: 20px;
+  }
+  footer p {
+    font-size: 12px;
+  }
+}
+/* End Footer */

@@ -1,0 +1,485 @@
+:root {
+    --main-color:blue;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-areas: 
+    'aside header header .'
+    'aside main main .'
+     'aside footer footer .'
+    ;
+    grid-template-columns: 20%;
+    grid-template-rows: 5%;
+}
+
+
+html {
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+svg {
+    width:1rem;
+}
+
+aside {
+    grid-area: aside;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-between;
+}
+
+
+main {
+    grid-area: main;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    margin: 80px 0;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    padding: 30px 0;
+}
+
+header {
+    grid-area: header;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 50px 0 0 0;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+ 
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 25px;
+}
+
+
+canvas {
+    height: 100% !important;
+    width: 100% !important;
+    }
+
+button ,.button-link  {
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-bottom:10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: var(--main-color);
+}
+
+
+h1 {
+    color: gray;
+    font-size: 1.3rem;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+h2, p {
+    margin: 0;
+}
+
+input {
+    width: 20%;
+    height: 30px;
+    border-radius: 10px;
+    border: 1px solid gainsboro;
+    padding: 5px;
+}
+
+
+header img {
+    width: 10%;
+    border-radius: 50%;
+}
+
+.admin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.6rem;
+    gap: 3px;
+}
+
+.search-form input[type="text"] {
+    padding: 8px;
+    width: 300px;
+    margin-left: 10px;
+   border: none;
+   border-radius:0;
+    border-bottom: 1px solid gainsboro;
+}
+
+
+.search-form input[type="submit"] {
+    padding: 10px;
+    background-color: gray;
+    color: #fff;
+    border: none;
+    width: 60px;
+    height:35px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.8rem;
+
+}
+
+
+.search-form input[type="submit"]:hover {
+    background-color: var(--main-color);
+    color: black;
+}
+
+
+.logo {
+    display: flex;
+    font-size: 0.8rem;
+    align-items: center;
+    gap: 5px;
+    margin: 30px 0;
+}
+
+.table-container {
+    overflow-x: auto;
+    padding: 0 20px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid gainsboro;
+}
+
+
+table th {
+    background-color: #f2f2f2;
+}
+
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+.avatar {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.edit-button ,.srchBtn,.cnfrm {
+    background-color: black;
+}
+
+
+.rfus {
+    display: block;
+}
+
+.delete-button,.rfus {
+    background-color: red;
+    color: white;
+}
+
+.delete-button:hover,.rfus:hover {
+    background-color: #e53935;
+}
+
+aside .btn {
+    display: flex;
+    justify-content: center;
+}
+
+aside .btn button:hover,.addStud:hover {
+    background-color: black;
+}
+
+.srchBtn:hover ,.edit-button:hover,.cnfrm:hover {
+    background-color: var(--main-color);
+    color: black;
+}
+
+aside .btn a {
+    color: white;
+    text-decoration: none;
+}
+
+
+aside li a {
+    padding: 5px;
+    font-size: 0.8rem;
+}
+
+aside li a:hover {
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+}
+
+/* chart-style */
+.squreContainer {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background-color: white;
+    padding: 30px 0;
+    box-shadow: gainsboro 0px 3px 3px;
+    border-radius: 10px;
+}
+
+.chart-container {
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+}
+
+
+.lineContainer {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background-color: white;
+    color: #61dafb;
+    padding: 30px 0;
+    box-shadow: gainsboro 0px 3px 3px;
+    border-radius: 10px;
+}
+
+
+.line-chart-container {
+    width: 70%;
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* end-chart-style */
+
+.infrmtion {
+    width: 30%;
+}
+
+.info {
+    display: flex;
+    font-size: 0.7rem;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.special {
+    display: flex;
+    align-items: center;
+    font-size: 0.6rem;
+    color: hotpink;
+}
+
+.menuBtn {
+    display: none;
+    position: absolute;
+    top: 8%;
+    background-color: #d9a3ab;
+    padding: 4px;
+    border-radius: 8px;
+}
+
+
+.showAside {
+    display: flex;
+    position: fixed;
+    top: 0;
+    height: 100%;
+    background-color: white;
+    padding: 0 10px;
+}
+
+
+.edit-frm {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.edit-frm div {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.edit-frm input {
+    width: 80%;
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid gainsboro;
+    background-color: transparent;
+    margin-right: 12px;
+}
+
+.edit-frm label {
+    text-align: center;
+}
+
+.details {
+    color: gray;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.message {
+    background-color: white;
+    box-shadow: gainsboro 0px 2px 6px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+}
+
+.admnMsyFrm {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.admnRp {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 30px;
+}
+
+.room-info {
+    margin: 20px;
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+}
+
+.basicInfo {
+    color: gray;
+    font-weight: bold;
+    display: flex;
+    margin: 22px 0;
+    background-color: white;
+    justify-content: space-around;
+    align-items: center;
+    padding: 9px 0;
+    border-radius: 10px;
+}
+
+.basicInfo span {
+    color: black;
+}
+
+.room-info div p {
+    margin-bottom: 10px;
+}
+
+.room-info h2 {
+    color: var(--main-color);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.room-info h3 {
+    color: #402626;
+    margin:25px 0;
+}
+
+.room-info ul {
+    list-style-type: auto;
+}
+
+.diffrInpt {
+    border-radius: 10px !important;
+}
+
+footer {
+    grid-area:footer;
+}
+
+@media screen and (max-width:600px) {
+
+      body {
+      display: block;
+          }
+
+
+       header {
+         flex-direction: column;
+          }
+
+
+      aside {
+            display: none;
+                }
+
+
+                .menuBtn {
+                    display: block;
+                }
+    .infrmtion {
+        width: 80%;
+    }
+
+    canvas {
+    height: 100%;
+    width: 100%;
+    }
+
+    .search-form input[type="text"] { 
+        margin-bottom: 10px;
+    }
+    
+}
